@@ -3,6 +3,7 @@
 __MACOSX
 *.log
 .env
+text.txt
 
 # === Node / Frontend ===
 Basic_Task_Manager/task_manager_frontend/node_modules/
