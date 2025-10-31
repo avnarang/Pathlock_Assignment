@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* … */
+
+@layer components {
+  .card { @apply bg-white rounded-2xl shadow-sm border border-slate-200; }
+
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl font-semibold transition-colors disabled:opacity-50 disabled:pointer-events-none; }
+  .btn:focus-visible { @apply ring-2 ring-blue-500 outline-none; }
+  .btn-primary { @apply btn bg-blue-600 text-white; }
+  .btn-primary:hover { @apply bg-blue-700; }
+  .btn-ghost { @apply btn bg-transparent text-slate-700; }
+  .btn-ghost:hover { @apply bg-slate-100; }
+  .btn-danger { @apply btn bg-rose-600 text-white; }
+  .btn-danger:hover { @apply bg-rose-700; }
+
+  .input { @apply w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-[15px] placeholder-slate-400 outline-none; }
+  .input:focus { @apply border-blue-500 ring-2 ring-blue-500/40; }
+
+  .label { @apply mb-1.5 block text-sm font-medium text-slate-700; }
+
+  /* container-page without variant @apply */
+  .container-page { max-width: 72rem; margin-left:auto; margin-right:auto; padding-left:1rem; padding-right:1rem; }
+  @media (min-width: 640px){ .container-page { padding-left:1.5rem; padding-right:1.5rem; } }
+  @media (min-width: 1024px){ .container-page { padding-left:2rem; padding-right:2rem; } }
+}

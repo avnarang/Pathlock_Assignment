@@ -1,0 +1,36 @@
+# === General ===
+.DS_Store
+__MACOSX
+*.log
+.env
+
+# === Node / Frontend ===
+Basic_Task_Manager/task_manager_frontend/node_modules/
+Basic_Task_Manager/task_manager_frontend/dist/
+Mini_Project_Manager/frontend/node_modules/
+Mini_Project_Manager/rontend/dist/
+
+
+# === .NET / Backend ===
+Basic_Task_Manager/task_manager_backend/bin/
+Basic_Task_Manager/task_manager_backend/obj/
+Basic_Task_Manager/task_manager_backend/.vs/
+Mini_Project_Manager/backend/src/api/bin/
+Mini_Project_Manager/backend/src/api/obj/
+Mini_Project_Manager/backend/src/api/.vs/
+Mini_Project_Manager/backend/src/application/bin/
+Mini_Project_Manager/backend/src/application/obj/
+Mini_Project_Manager/backend/src/application/.vs/
+Mini_Project_Manager/backend/src/domain/bin/
+Mini_Project_Manager/backend/src/domain/obj/
+Mini_Project_Manager/backend/src/domain/.vs/
+Mini_Project_Manager/backend/src/infrastructure/bin/
+Mini_Project_Manager/backend/src/infrastructure/obj/
+Mini_Project_Manager/backend/src/infrastructure/.vs/
+
+
+
+# === OS specific ===
+Thumbs.db
+ehthumbs.db
+Desktop.ini
